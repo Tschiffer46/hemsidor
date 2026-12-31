@@ -1,19 +1,13 @@
 export default function OmOss() {
   return (
-    <section className="section" id="om-oss">
+    <section className="section section-sky" id="om-oss">
       <div className="wrap stack">
         <h2>Om oss</h2>
         <p className="lead">
-          Agile Transition är ett konsultbolag med bas i södra Sverige. Vi hjälper organisationer att
-          arbeta smartare, och nu hjälper vi också småföretag att synas online med professionella
-          hemsidor.
-        </p>
-        <p className="lead">
-          Vi har lång erfarenhet av digital produktutveckling och affärsutveckling. Vårt mål är att
-          göra professionell webbutveckling tillgänglig för alla företag, oavsett storlek.
+          Agile Transition är ett litet bolag i södra Sverige med lång erfarenhet av digital produktutveckling. Vi gör egna appar och bygger några hemsidor åt andra.
         </p>
         <p>
-          <a href="https://agiletransition.se">agiletransition.se</a>
+          <a href="https://agiletransition.se">Mer om oss på agiletransition.se</a>
         </p>
       </div>
     </section>

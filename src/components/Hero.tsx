@@ -2,14 +2,12 @@ export default function Hero() {
   return (
     <section className="hero">
       <div className="wrap hero-text">
-        <h1>En hemsida som är byggd för just ditt företag.</h1>
+        <h1>Enkla hemsidor för mindre företag.</h1>
         <p className="lead">
-          Professionella hemsidor för småföretag: specialdesignade, snabba och hostade i Europa. Fast
-          pris, ingen WordPress, leverans på 1–2 veckor.
+          Vi bygger hemsidor till fast pris och sköter driften i Europa. Just nu tar vi bara mindre uppdrag.
         </p>
         <div className="actions">
           <a className="button" href="#erbjudande">Se paket och priser</a>
-          <a className="button button-quiet" href="#kontakt">Kontakta oss</a>
         </div>
       </div>
       <div className="horizon">

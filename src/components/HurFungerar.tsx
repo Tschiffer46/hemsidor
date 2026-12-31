@@ -1,7 +1,7 @@
 const steps = [
   {
     title: 'Kontakt',
-    description: 'Vi pratar om din verksamhet, dina mål och vad du vill kommunicera. Inget tekniskt krångel.',
+    description: 'Vi pratar om din verksamhet, dina mål och vad du vill kommunicera.',
   },
   {
     title: 'Design & innehåll',
@@ -9,7 +9,7 @@ const steps = [
   },
   {
     title: 'Utveckling',
-    description: 'Vi bygger din sajt med modern teknik: snabb, säker och mobilanpassad från grunden.',
+    description: 'Vi bygger sajten och du ser den innan den publiceras.',
   },
   {
     title: 'Lansering & drift',
@@ -19,11 +19,11 @@ const steps = [
 
 export default function HurFungerar() {
   return (
-    <section className="section section-sky" id="hur-fungerar-det">
+    <section className="section" id="hur-fungerar-det">
       <div className="wrap">
         <div className="section-head">
           <h2>Så fungerar det</h2>
-          <p className="lead">Från första kontakt till färdig hemsida, enkelt och smidigt.</p>
+          <p className="lead">Från första kontakt till färdig hemsida.</p>
         </div>
         <ol className="columns steps">
           {steps.map((step) => (

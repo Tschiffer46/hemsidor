@@ -33,8 +33,7 @@ export default function Referenser() {
     <section className="section section-sky" id="referenser">
       <div className="wrap">
         <div className="section-head">
-          <h2>Referenser</h2>
-          <p className="lead">Här är några exempel på hemsidor vi har byggt.</p>
+          <h2>Hemsidor vi har byggt</h2>
         </div>
         <div className="projects">
           {references.map((ref, index) => (

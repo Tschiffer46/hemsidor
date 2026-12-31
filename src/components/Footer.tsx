@@ -16,7 +16,7 @@ export default function Footer() {
           </p>
         </div>
         <ul>
-          <li><a href="https://agiletransition.se/#uppdrag">Rådgivning</a></li>
+          <li><a href="https://agiletransition.se/#uppdrag">Mindre uppdrag</a></li>
           <li><a href="https://hemsidor.agiletransition.se">Hemsidor</a></li>
           <li><a href="https://ehandel.agiletransition.se">E-handel</a></li>
           <li><a href="https://agiletransition.se/#projekt">Projekt</a></li>

@@ -2,7 +2,7 @@ import type { MouseEvent } from 'react'
 import Brand from './Brand'
 
 const links = [
-  { label: 'Rådgivning', href: 'https://agiletransition.se/#uppdrag' },
+  { label: 'Mindre uppdrag', href: 'https://agiletransition.se/#uppdrag' },
   { label: 'Hemsidor', href: 'https://hemsidor.agiletransition.se' },
   { label: 'E-handel', href: 'https://ehandel.agiletransition.se' },
   { label: 'Projekt', href: 'https://agiletransition.se/#projekt' },
@@ -23,7 +23,7 @@ function Menu({ onClick }: { onClick?: (e: MouseEvent<HTMLUListElement>) => void
         </li>
       ))}
       <li>
-        <a className="button" href="#kontakt">Kontakt</a>
+        <a href="#kontakt">Kontakt</a>
       </li>
     </ul>
   )

@@ -2,7 +2,6 @@ import Nav from './components/Nav'
 import Hero from './components/Hero'
 import Erbjudande from './components/Erbjudande'
 import HurFungerar from './components/HurFungerar'
-import VarforOss from './components/VarforOss'
 import OmOss from './components/OmOss'
 import Referenser from './components/Referenser'
 import Kontakt from './components/Kontakt'
@@ -16,9 +15,8 @@ function App() {
       <main id="innehall">
         <Hero />
         <Erbjudande />
-        <HurFungerar />
-        <VarforOss />
         <Referenser />
+        <HurFungerar />
         <OmOss />
         <Kontakt />
       </main>

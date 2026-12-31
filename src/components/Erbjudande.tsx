@@ -4,39 +4,29 @@ const packages = [
     price: '6 995 kr',
     monthly: '495 kr/mån',
     delivery: '1–2 veckor',
-    highlighted: false,
     features: [
-      'Upp till 5 specialdesignade sidor, varje sida unik, inga mallar',
-      'Modern teknik (React/Vite): snabb, säker och framtidssäkrad',
-      '100% europeisk hosting (Hetzner, EU) med full GDPR-efterlevnad',
-      'SSL-certifikat inkluderat',
-      'Responsiv design: mobil, surfplatta och desktop',
+      'Upp till 5 sidor',
+      'Egen design, anpassad för mobil och dator',
       'Kontaktformulär',
+      'Drift hos Hetzner i EU, med SSL-certifikat',
       'Grundläggande cookiehantering för GDPR',
-      '2–3 innehållsuppdateringar per år ingår i månadsavgiften',
-      'Ytterligare uppdateringar kan köpas till löpande',
+      '2–3 innehållsuppdateringar per år',
     ],
   },
   {
     name: 'Webbpaketet Pro',
-    badge: 'Populärast',
     price: '19 995 kr',
     monthly: '795 kr/mån',
     delivery: '2–3 veckor',
-    highlighted: true,
     features: [
-      'Upp till 10 specialdesignade sidor, varje sida unik, inga mallar',
-      'Modern teknik (React/Vite): snabb, säker och framtidssäkrad',
-      '100% europeisk hosting (Hetzner, EU) med full GDPR-efterlevnad',
-      'SSL-certifikat inkluderat',
-      'Responsiv design: mobil, surfplatta och desktop',
-      'Avancerade kontakt- och offertformulär',
-      'Grundläggande cookiehantering för GDPR',
-      'SEO-optimering: synlighet i Google från dag ett',
-      '4 timmars webbanalys & rapportering: vi analyserar trafik och ger konkreta förbättringsförslag',
-      'Interaktiva sektioner: bildgalleri, animationer, FAQ-accordion',
-      '5 innehållsuppdateringar per år ingår i månadsavgiften',
-      'Prioriterad support med snabbare svarstid',
+      'Upp till 10 sidor',
+      'Allt i Webbpaketet',
+      'Utökade kontakt- och offertformulär',
+      'Bildgalleri, animationer eller vanliga frågor',
+      'SEO-optimering',
+      '4 timmars webbanalys och rapportering',
+      '5 innehållsuppdateringar per år',
+      'Prioriterad support',
     ],
   },
 ]
@@ -46,11 +36,8 @@ export default function Erbjudande() {
     <section className="section" id="erbjudande">
       <div className="wrap">
         <div className="section-head">
-          <h2>Vårt erbjudande</h2>
-          <p className="lead">
-            Välj det paket som passar din verksamhet, från grundläggande närvaro till avancerad
-            digital satsning.
-          </p>
+          <h2>Paket och priser</h2>
+          <p className="lead">Två paket, beroende på hur mycket du behöver.</p>
         </div>
 
         <div className="plans">
@@ -58,7 +45,6 @@ export default function Erbjudande() {
             <article className="plan" key={pkg.name}>
               <div className="stack">
                 <h3>{pkg.name}</h3>
-                {pkg.badge && <p className="small">{pkg.badge}</p>}
                 <p className="price">{pkg.price}</p>
                 <p className="small">+ moms, engångskostnad</p>
                 <p>
@@ -73,8 +59,8 @@ export default function Erbjudande() {
               <p className="small">
                 Leveranstid: <strong>{pkg.delivery}</strong> från godkänt innehåll
               </p>
-              <a className={pkg.highlighted ? 'button' : 'button button-quiet'} href="#kontakt">
-                Kom igång
+              <a className="button button-quiet" href="#kontakt">
+                Hör av dig
               </a>
             </article>
           ))}
