@@ -10,6 +10,8 @@ export default function Footer() {
           <p>
             {COMPANY_NAME}
             <br />
+            Org.nr 559378-3045
+            <br />
             Hjärup, Skåne
           </p>
         </div>
