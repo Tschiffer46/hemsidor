@@ -165,7 +165,7 @@ h3 { font-size: 1.35rem; font-weight: 700; }
 
 /* Sidfot */
 .site-foot { background: var(--ink); color: #d5e2eb; padding-block: 3rem; font-size: 1rem; }
-.site-foot .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 2rem; }
+.site-foot .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 2rem; }
 .site-foot a { color: #fff; }
 .site-foot ul { list-style: none; display: grid; gap: .4rem; align-content: start; }
 .site-foot .brand { color: #fff; }
