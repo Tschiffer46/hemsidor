@@ -10,19 +10,20 @@ import Footer from './components/Footer'
 
 function App() {
   return (
-    <div className="min-h-screen">
+    <>
+      <a className="skip" href="#innehall">Hoppa till innehållet</a>
       <Nav />
-      <main>
+      <main id="innehall">
         <Hero />
         <Erbjudande />
         <HurFungerar />
         <VarforOss />
-        <OmOss />
         <Referenser />
+        <OmOss />
         <Kontakt />
       </main>
       <Footer />
-    </div>
+    </>
   )
 }
 

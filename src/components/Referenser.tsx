@@ -1,43 +1,56 @@
 const references = [
   {
-    name: 'AZ Profil',
-    url: 'https://azprofil.se',
-    description: 'Profilkläder och trycksaker för företag.',
+    name: 'Padel to Business',
+    kind: 'Hemsida med anmälan',
+    url: 'https://padeltobusiness.se',
+    image: '/padeltobusiness.jpg',
+    alt: 'Startsidan för Padel to Business',
+    description:
+      'Ett affärsnätverk som träffas över padel i Malmötrakten. På sidan finns kalendern, anmälan till träffarna och medlemskapen.',
   },
   {
-    name: 'ASP2B',
-    url: 'https://asp2b.se',
-    description: 'Affärsutveckling och coaching för småföretag.',
+    name: 'AZ Profil',
+    kind: 'Företagshemsida',
+    url: 'https://azprofil.se',
+    image: '/azprofil.jpg',
+    alt: 'Startsidan för AZ Profil',
+    description:
+      'Profilkläder, arbetskläder och tryck från Lund. Hemsidan finns på svenska, danska och engelska.',
+  },
+  {
+    name: 'Qvistig',
+    kind: 'Sökbart arkiv',
+    url: 'https://fraganils.se',
+    image: '/qvistig.jpg',
+    alt: 'Ortnamnsregistret på Qvistig',
+    description:
+      'Nils Hörnqvists förklaringar av svenska ortnamn, samlade och sökbara. Besökare kan skicka in frågor om sin egen ort.',
   },
 ]
 
 export default function Referenser() {
   return (
-    <section id="referenser" className="py-20 bg-white">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-3xl sm:text-4xl font-bold text-h-dark text-center mb-4">
-          Referenser
-        </h2>
-        <p className="text-h-mid text-center mb-14 max-w-xl mx-auto">
-          Här är några exempel på hemsidor vi har byggt.
-        </p>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto">
-          {references.map((ref) => (
-            <a
-              key={ref.name}
-              href={ref.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`Besök ${ref.name} – kundexempel`}
-              className="bg-h-light rounded-2xl p-6 hover:shadow-md transition-shadow group"
-            >
-              <h3 className="font-semibold text-h-dark text-lg mb-2 group-hover:text-h-teal transition-colors">
-                {ref.name}
-              </h3>
-              <p className="text-h-mid text-sm leading-relaxed mb-3">{ref.description}</p>
-              <span className="text-h-teal text-sm font-medium">{ref.url.replace('https://', '')}</span>
-            </a>
+    <section className="section section-sky" id="referenser">
+      <div className="wrap">
+        <div className="section-head">
+          <h2>Referenser</h2>
+          <p className="lead">Här är några exempel på hemsidor vi har byggt.</p>
+        </div>
+        <div className="projects">
+          {references.map((ref, index) => (
+            <article className={index === 0 ? 'project project-lead' : 'project'} key={ref.name}>
+              <div className="shot">
+                <img src={ref.image} width="1279" height="640" loading="lazy" alt={ref.alt} />
+              </div>
+              <div className="stack">
+                <p className="kind">{ref.kind}</p>
+                <h3>{ref.name}</h3>
+                <p>{ref.description}</p>
+                <p>
+                  <a href={ref.url}>{ref.url.replace('https://', '')}</a>
+                </p>
+              </div>
+            </article>
           ))}
         </div>
       </div>
